@@ -6,6 +6,7 @@ While in mid air, use **Q** and **E** to rotate the player.<br>
 Try to land on your wheels to maintain speed!<br>
 While in the air, you can also **click** you mouse to dash! This will give you a small speed boost and also perform a cool flip.<br>
 Your goal is to reach the end of the level as fast as you possibly can - using your dash to take two seconds off your total time.<br>
+You may press **R** at any time to reset your car. 
 
 # **Level Features**
 **Boost pads**<br>
